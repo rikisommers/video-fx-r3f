@@ -1,0 +1,73 @@
+{
+  "name": "video-fx-r3f",
+  "version": "0.1.0",
+  "description": "CRT screen post-processing effect for three.js postprocessing and React Three Fiber: scanlines, phosphor masks, curvature, convergence, glow, moir\u00e9 and scan bands.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./vanilla": {
+      "types": "./src/vanilla.d.ts",
+      "default": "./src/vanilla.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "three",
+    "threejs",
+    "react-three-fiber",
+    "r3f",
+    "postprocessing",
+    "crt",
+    "retro",
+    "shader",
+    "scanlines",
+    "effect"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rikisommers/video-fx-r3f.git"
+  },
+  "homepage": "https://github.com/rikisommers/video-fx-r3f#readme",
+  "scripts": {
+    "dev": "vite",
+    "build:demo": "vite build",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "three": ">=0.156.0",
+    "postprocessing": "^6.36.0",
+    "react": ">=18",
+    "@react-three/fiber": ">=8"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "@react-three/fiber": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "leva": "^0.10.1",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "vite": "^8.4.4"
+  }
+}
